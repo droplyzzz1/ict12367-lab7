@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+
+{% load static %}
+<link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+
+<title>บันทึกข้อมูลพนักงาน</title>
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>บันทึกข้อมูลพนักงาน</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="ชื่อ - นามสกุล">
+
+<label>Email</label>
+<input type="email" placeholder="@อีเมล">
+
+<label>Position</label>
+<select>
+    <option>ผู้จัดการ</option>
+    <option>นักพัฒนา</option>
+    <option>นักออกแบบ</option>
+</select>
+
+<label>Phone Number</label>
+<input type="text" placeholder="เบอร์โทรศัพท์">
+
+<button type="submit">ส่งข้อมูล</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
